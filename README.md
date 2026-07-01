@@ -1,6 +1,9 @@
 ## Hi there 👋
 
 Tertarik IoT, Machine Learning, Fullstack, Novel
+
+Some notes for Github command and other: 
+https://docs.google.com/document/d/1g45orXS3fRbgluBNwWTKDF6Lx6oiZ8ODUXY-GVLszCo/edit?usp=sharing
 <!--
 **KrishnaArdiDev/KrishnaArdiDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

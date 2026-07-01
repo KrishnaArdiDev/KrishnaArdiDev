@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Tertarik IoT, Machine Learning, Fullstack, Novel
+Tertarik IoT, Machine Learning, Fullstack, Novel, Seni
 
 Some notes for Github command and other: 
 https://docs.google.com/document/d/1g45orXS3fRbgluBNwWTKDF6Lx6oiZ8ODUXY-GVLszCo/edit?usp=sharing

@@ -1,7 +1,6 @@
 ## Hi there 👋
 
-
-## ANJAY
+Tertarik IoT, Machine Learning, Fullstack, Novel
 <!--
 **KrishnaArdiDev/KrishnaArdiDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
